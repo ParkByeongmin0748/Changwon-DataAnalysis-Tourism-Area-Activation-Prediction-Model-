@@ -1,0 +1,1 @@
+# Changwon-DataAnalysis-Tourism-Area-Activation-Prediction-Model-
